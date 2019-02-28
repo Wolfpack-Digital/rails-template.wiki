@@ -47,5 +47,5 @@ end
 
 ### Demo 
 #### Byebug demo
-![byebug demo](https://i.imgur.com/j8hYrXX.gifv)
+![byebug demo](https://media.giphy.com/media/e5RG0IUHqMAPigBKKq/giphy.gif)
 
