@@ -1,4 +1,4 @@
-When developing frontend in rails application you have two options: `sprockets` or `webpacker`. Starting from rails 5.1+ we recommend using [webpacker](https://github.com/rails/webpacker).
+When developing frontend in rails applications you have two options: `sprockets` or `webpacker`. Starting from rails 5.1+ we recommend using [webpacker](https://github.com/rails/webpacker).
 
 # Vue
 ### Setup
