@@ -1,4 +1,4 @@
-When developing frontend in rails application you have two options: `sprockets` or `webpacker`. Starting from rails 5.1+ we recommend to use [webpacker](https://github.com/rails/webpacker)
+When developing frontend in rails application you have two options: `sprockets` or `webpacker`. Starting from rails 5.1+ we recommend using [webpacker](https://github.com/rails/webpacker).
 
 # Vue
 ### Setup
@@ -13,8 +13,12 @@ For more information check [this guide](https://github.com/rails/webpacker#vue)
 
 ## ESLint
 
-1. `yarn install --dev babel-eslint eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-vue`
-2. Create a file in the root folder called `.eslintrc` and add the following config:
+1. Run in your project root folder 
+```
+yarn install --dev babel-eslint eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-vue
+```
+
+2. Configure ESLint. Create a file in the root folder called `.eslintrc` OR under the `eslintConfig` key in [packages.json](https://eslint.org/docs/user-guide/configuring) with the following config. Note: You can change [the rules](https://eslint.org/docs/rules/) based on project preferences
 ```json
 {
   "env": {
@@ -37,8 +41,10 @@ For more information check [this guide](https://github.com/rails/webpacker#vue)
   }
 }
 ```
-3. Also we recommend adding this to your VSCode settings(`.vscode/settings.json`) and install [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur)
+3. Recommended: Configure VSCode and install [Vetur](https://marketplace.visualstudio.com/items?itemName=octref.vetur).
 ```json
+.vscode/settings.json
+
 {
   "editor.formatOnSave": false,
   "javascript.format.enable": false,
