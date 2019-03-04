@@ -15,7 +15,7 @@ For more information check [this guide](https://github.com/rails/webpacker#vue)
 
 1. Run in your project root folder 
 ```
-yarn install --dev babel-eslint eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-vue
+yarn add --dev babel-eslint eslint eslint-config-airbnb-base eslint-plugin-import eslint-plugin-vue
 ```
 * [eslint](https://github.com/eslint/eslint) - tool for identifying and reporting on patterns found in ECMAScript/JavaScript code.
 * [babel-eslint](https://github.com/babel/babel-eslint) - ESLint's default parser and core rules only suppport the latest final ECMAScript standard and do not support experimental (such as new features) and non-standard (such as Flow or TypeScript types) syntax provided by Babel. babel-eslint is a parser that allows ESLint to run on source code that is transformed by Babel.
@@ -62,6 +62,25 @@ yarn install --dev babel-eslint eslint eslint-config-airbnb-base eslint-plugin-i
       ".vue",
       ".jsx"
     ]
-  }
+  },
+  "eslint.validate": [
+    {
+      "language": "html",
+      "autoFix": true
+    },
+    {
+      "language": "vue",
+      "autoFix": true
+    },
+    {
+      "language": "javascript",
+      "autoFix": true
+    },
+    {
+      "language": "javascriptreact",
+      "autoFix": true
+    }
+  ],
+  "editor.minimap.enabled": false
 }
 ```
