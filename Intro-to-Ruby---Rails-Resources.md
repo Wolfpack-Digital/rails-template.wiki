@@ -4,6 +4,7 @@
 ## Ruby resources
 - https://www.ruby-lang.org/en/documentation/quickstart/
 - https://www.codecademy.com/learn/learn-ruby
+- https://www.youtube.com/watch?v=Dji9ALCgfpM
 
 ## Rails resources
 - https://gorails.com/episodes/our-first-api?autoplay=1
