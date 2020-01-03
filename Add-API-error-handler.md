@@ -7,7 +7,7 @@ module ApiErrorHandling
   extend ActiveSupport::Concern
 
   included do
-    respond_to :json
+    # respond_to :json - you may need to add this if you are on rails 5 or below
 
     rescue_from ActiveRecord::RecordNotFound do |exception|
       Bugsnag.notify(exception)
