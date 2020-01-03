@@ -1,3 +1,6 @@
+## Intro
+- rails API auth solution with doorkeeper
+- check this example API - [auth-example-api](https://github.com/Wolfpack-Digital/auth-example-api/)
 ## Setup
 
 - create a `Users` model
@@ -293,3 +296,5 @@ Authorization: Bearer BFIVmi0Fgze4_KRDKeTxXL8RpaZ_-c1oNOVViMzD9lk
     "expired": false
 }
 ```
+
+- Aditionally - you can check [this](https://www.getpostman.com/collections/225be20cbe67a425c93e) postman collection
