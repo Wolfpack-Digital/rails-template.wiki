@@ -58,3 +58,30 @@ class Api::V1::BaseController < ActionController::API
   ...
 end
 ```
+
+### create `app/serializers/validation_errors_serializer.rb` class and add the following:
+
+```ruby
+# frozen_string_literal: true
+
+# Serialize errors for ApiErrorHandling
+class ValidationErrorsSerializer
+  attr_reader :record
+
+  def initialize(record)
+    @record = record
+  end
+
+  def serialize
+    record.errors.details.map do |field, details|
+      details.map do |error_details|
+        {
+          resource: record.class.to_s,
+          field: field.to_s,
+          code: error_details[:error].to_s
+        }
+      end
+    end.flatten
+  end
+end
+```
