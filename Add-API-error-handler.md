@@ -1,6 +1,7 @@
 ### create `app/controllers/concerns/api_error_handling.rb`
 
 ```ruby
+# frozen_string_literal: true
 
 module ApiErrorHandling
   extend ActiveSupport::Concern
@@ -64,7 +65,6 @@ end
 ```ruby
 # frozen_string_literal: true
 
-# Serialize errors for ApiErrorHandling
 class ValidationErrorsSerializer
   attr_reader :record
 
