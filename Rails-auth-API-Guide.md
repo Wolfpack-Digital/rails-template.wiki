@@ -4,7 +4,7 @@
 ## Setup
 
 - create a `Users` model
-rails g model User email:string:uniq password_digest:string
+`rails g model User email:string:uniq password_digest:string`
 
 - add `[doorkeeper](https://rubygems.org/gems/doorkeeper)` and `[bcrypt](https://rubygems.org/gems/bcrypt)` gems and run `bundle install`
 
